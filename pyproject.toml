@@ -5,6 +5,7 @@ description = "Safety-first automotive embedded-software debugging agent"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+  "mcp>=1.0.0",
   "openai>=1.0.0",
   "pydantic>=2.0.0",
   "python-dotenv>=1.0.0",
@@ -12,6 +13,7 @@ dependencies = [
 
 [project.scripts]
 embedpilot = "embedpilot.cli:main"
+embedpilot-log-mcp = "embedpilot.log_mcp_server:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/embedpilot"]

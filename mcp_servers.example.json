@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "embedpilot-logs": {
+      "command": "python",
+      "args": ["-m", "embedpilot.log_mcp_server"],
+      "env": {
+        "EMBEDPILOT_LOG_DIR": "D:/00_WorkSpace/01_Codex/EmbedPilot/logs"
+      }
+    }
+  }
+}
